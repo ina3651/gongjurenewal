@@ -1,0 +1,10 @@
+# Gongju High School Website Renewal
+
+## Task 1: Setup Data Constants
+- [ ] Create `lib/constants.ts` <!-- id: 0 -->
+    - [ ] Define `NAV_ITEMS` (6 menus) <!-- id: 1 -->
+    - [ ] Define `QUICK_LINKS` (Dashboard icons) <!-- id: 2 -->
+    - [ ] Define `HERO_CONTENT` <!-- id: 3 -->
+
+## Future Tasks
+- [ ] Task 2: ... (TBD)

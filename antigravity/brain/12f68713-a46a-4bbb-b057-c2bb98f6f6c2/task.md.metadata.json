@@ -1,0 +1,6 @@
+{
+  "artifactType":  "ARTIFACT_TYPE_TASK",
+  "summary":  "Updated Phase 1 tasks with specific requirements:\n- Added specific color configuration.\n- Added font setup (Inter & Cinzel).\n- Added fog animation requirement.",
+  "updatedAt":  "2026-01-04T09:20:26.760265400Z",
+  "version":  "1"
+}
